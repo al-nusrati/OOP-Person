@@ -43,3 +43,8 @@ bool Teacher::getTeachesEnglish() {
 bool Teacher::getTeachesScience() {
 	return teachesScience;
 }
+
+void Teacher::sayHello()
+{
+	cout << "Hello from Teacher." << endl;
+}

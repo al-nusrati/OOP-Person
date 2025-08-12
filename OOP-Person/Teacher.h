@@ -32,4 +32,5 @@ public:
 	bool getTeachesMath();
 	bool getTeachesEnglish();
 	bool getTeachesScience();
+	void sayHello() override;
 };

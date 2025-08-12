@@ -30,33 +30,35 @@ int main()
 
 
 	//--- App BODY --------------------------------
-		//Person p1("Jawad", "Ahmed", 19, "PAK");  
-	Businessman b1("Ashir", "Ahmed", 15, "IND", Business::Finance, 55);
 
+	//Person p1("Jawad", "Ahmed", 19, "PAK");  
+
+	// Businessman
+	Businessman b1("Ashir", "Ahmed", 15, "IND", Business::Finance, 55);
+	b1.sayHello();
 	cout << "First Name: " << b1.getFirstName() << endl;
 	cout << "Last Name: " << b1.getLastName() << endl;
 	cout << "Age: " << b1.getAge() << endl;
 	cout << "Country: " << b1.getCountry() << endl;
 	cout << "Color: " << b1.strColor(b1.getBusiness()) << endl;
-	cout << "Employees: " << b1.getNumberOfEmployees() << endl;
+	cout << "Employees: " << b1.getNumberOfEmployees() << "\n\n\n";
 
+	// Teacher
 	Teacher t1("Ashir", "Ahmed", 15, "IRAN", Qualification::UnderMatric, "APSACS", true, false, true);
-
-	cout << "\n\nFirst Name: " << t1.getFirstName() << endl;
+	t1.sayHello();
+	cout << "First Name: " << t1.getFirstName() << endl;
 	cout << "Last Name: " << t1.getLastName() << endl;
 	cout << "Age: " << t1.getAge() << endl;
 	cout << "Country: " << t1.getCountry() << endl;
 	cout << "Qualification: " << t1.qual(t1.getQualification()) << endl;
 	cout << "School Name: " << t1.getSchoolName() << endl;
-
 	cout << "Teaches Math: " << (t1.getTeachesMath() ? "Yes" : "No") << endl;
 	cout << "Teaches English: " << (t1.getTeachesEnglish() ? "Yes" : "No") << endl;
 	cout << "Teaches Science: " << (t1.getTeachesScience() ? "Yes" : "No") << endl;
 
 	cout << "\nTotal Person Counts: " << b1.getPersonCount() << endl << endl;
 
-	b1.sayHello();
-	t1.sayHello();
+	return 0;
 	
 	//---------------------------------------------
 
